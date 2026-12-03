@@ -40,6 +40,8 @@ class UserInformation:
 
 stop = input("Enter STOP to end. Press any key + ENTER to continue: ").lower()
 
+counter = 1
+
 while stop != "stop":
     name1 = input("Enter your first name: ")
     name2 = input("Enter your last name: ")
@@ -50,14 +52,10 @@ while stop != "stop":
     
     user = UserInformation(name1, name2, street, city, sta, emailAddress)
     
-    counter = 1
     print(f"\nUser {counter}:")
     counter += 1
     
     user.DisplayName()
     user.DisplayAddress()
     
-    stop = input("Enter STOP to end. Press any key + ENTER to continue: ").lower()
-
-
-
+    stop = input("\nEnter STOP to end. Press any key + ENTER to continue: ").lower()
