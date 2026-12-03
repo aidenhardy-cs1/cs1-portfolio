@@ -16,7 +16,7 @@ This is my first Python program. It prints a message to the screen.
 - How to upload a prject to GitHub
 
 ## Future Improvements
-- As the user for their name
+- Ask the user for their name
 - Print a personalized greeting
 - Add comments
 
