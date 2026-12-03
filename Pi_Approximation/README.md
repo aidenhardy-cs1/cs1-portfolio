@@ -9,11 +9,11 @@ This program asks the user for an error tolerance. Then the program prints pi ap
 - Using input from the user
 - Using long arithmetic (parentheses, exponents, etc.)
 
-## While I learned
-
+## What I learned
+- Using input from user in arithmetic functions
 
 ## Future Improvements
-
+- 
 
 ## Author
 Created by Aiden Hardy as part of my Computer Science I Coursework.
