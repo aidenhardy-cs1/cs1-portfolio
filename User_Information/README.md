@@ -13,7 +13,7 @@ This program takes information from the user with a class and returns the inform
 - How to use methods
 
 ## Future Improvements
-- Better structure
+- Improved structure
 - More comments
 
 ## Author
