@@ -13,7 +13,8 @@ This program asks the user for an error tolerance. Then the program prints pi ap
 - Using input from user in arithmetic functions
 
 ## Future Improvements
-- 
+- Add more digits of pi
+- Add comments
 
 ## Author
 Created by Aiden Hardy as part of my Computer Science I Coursework.
